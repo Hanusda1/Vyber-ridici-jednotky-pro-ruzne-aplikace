@@ -307,7 +307,7 @@ Jako vedoucí inženýr jste převzal projekt po nezkušeném brigádníkovi, kt
 Proč hobby reléové moduly s optočleny určené pro Arduino v průmyslovém rozváděči často shoří nebo způsobí trvalé sepnutí zátěže (tzv. přivaření kontaktů), i když jmenovitý proud relé je 10 A a cívka stykače odebírá jen 0,5 A?
 
 *Vaše odpověď:*
-`...`
+`Hobby reléové moduly jsou dimenzované jen pro čistě odporovou zátěž, takže při spínání indukční cívky stykače bez ochranných prvků (dioda, RC člen) vzniká při vypnutí vysokonapěťový elektrický oblouk, který jejich levné kontakty snadno roztaví a svaří dohromady.`
 
 ---
 
